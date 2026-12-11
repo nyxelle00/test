@@ -63,6 +63,8 @@ Object metadata is exposed using [Schema.org](http://schema.org) and [Open Graph
 
 Questions can be directed to **collectionbuilder.team@gmail.com**
 
+Modifica fatta da nyxelle
+
 ## License
 
 CollectionBuilder documentation and general web content is licensed [Creative Commons Attribution-ShareAlike 4.0 International](http://creativecommons.org/licenses/by-sa/4.0/). 
